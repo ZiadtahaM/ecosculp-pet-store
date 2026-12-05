@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EcoSculp Sanctuary — Wildlife Hospital & Emergency Animal Rescue</title>
+  <title>EcoSculp Sanctuary - Wildlife Rescue Concept (Demo)</title>
   <meta name="description" content="Dedicated to healing, rehabilitating, and protecting injured wildlife, stray companion animals, and endangered fauna. We heal animals with compassion and science.">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,14 +37,17 @@
     .status-ready { background: #d1fae5; color: #065f46; }
     .status-released { background: #e0e7ff; color: #3730a3; }
     .emergency-hotline { position: fixed; bottom: 30px; right: 30px; background: #dc2626; color: #fff; padding: 14px 24px; border-radius: 50px; font-weight: 800; box-shadow: 0 10px 30px rgba(220,38,38,0.4); z-index: 9999; cursor: pointer; display: flex; align-items: center; gap: 10px; border: none; }
+    .demo-strip { background: #fef3c7; color: #78350f; text-align: center; font-size: 12px; font-weight: 700; letter-spacing: .3px; padding: 8px 14px; text-transform: uppercase; }
     .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(6,78,59,0.85); backdrop-filter: blur(8px); z-index: 10000; overflow-y: auto; padding: 20px; }
   </style>
 </head>
 <body>
 
+  <div class="demo-strip">Design concept &middot; fictional sanctuary &middot; sample cases &middot; nothing here dispatches a real rescue team</div>
+
   <!-- Emergency Dispatch Floating Button -->
   <button class="emergency-hotline" onclick="openEmergencyModal()">
-    <i class="fas fa-ambulance"></i> 24/7 ANIMAL RESCUE HOTLINE
+    <i class="fas fa-ambulance"></i> RESCUE HOTLINE (DEMO)
   </button>
 
   <header class="navbar">
@@ -64,7 +67,7 @@
   <section class="hero-sec">
     <div style="max-width: 800px; margin: 0 auto;">
       <span style="background: rgba(110,231,183,0.2); color: #6ee7b7; padding: 6px 16px; border-radius: 50px; font-size: 12px; font-weight: bold; text-transform: uppercase; border: 1px solid rgba(110,231,183,0.4); display: inline-block; margin-bottom: 20px;">
-        Non-Profit Wildlife Hospital & Trauma Center
+        Wildlife Hospital Concept &middot; Demo
       </span>
       <h1 style="font-size: 52px; margin: 0 0 20px; line-height: 1.2;">We Heal, Rehabilitate &<br><span style="color: #6ee7b7;">Protect Innocent Lives</span></h1>
       <p style="font-size: 19px; color: #e2e8f0; line-height: 1.6; margin-bottom: 35px;">
@@ -146,7 +149,7 @@
   <footer style="background: #064e3b; color: #d1fae5; padding: 60px 20px 40px; text-align: center; font-size: 14px;">
     <div style="max-width: 800px; margin: 0 auto;">
       <h3 style="color: #6ee7b7; font-size: 24px; margin-bottom: 10px;"><i class="fas fa-heart"></i> EcoSculp Sanctuary & Wildlife Rescue</h3>
-      <p>501(c)(3) Licensed Animal Welfare & Wildlife Rehabilitation Foundation · 24/7 Dispatch Center</p>
+      <p>Fictional sanctuary &middot; design concept &middot; sample patient dossiers</p>
       <p style="margin-top: 20px; font-size: 12px; color: #a7f3d0;">© 2026 EcoSculp Sanctuary. We heal and protect every living creature.</p>
     </div>
   </footer>
@@ -155,8 +158,8 @@
     function openEmergencyModal() {
       showModal(`
         <h2 style="color:#dc2626; margin-top:0;"><i class="fas fa-ambulance"></i> Emergency Animal Rescue Dispatch</h2>
-        <p style="color:#475569; font-size:14px;">Our mobile rescue ambulances are equipped with oxygen units, warmers, and trauma immobilization kits.</p>
-        <form onsubmit="event.preventDefault(); alert('🚨 RESCUE DISPATCHED! Our wildlife ambulance unit has received your report with highest priority.'); closeModal();">
+        <p style="color:#475569; font-size:14px;">This is a design mockup of an intake form. Nothing is sent anywhere and no rescue team is dispatched. In a real build this would post to the sanctuary's dispatch desk.</p>
+        <form onsubmit="event.preventDefault(); alert('Demo only - no report was sent. In a real build this would open a dispatch ticket for the rescue team.'); closeModal();">
           <label style="font-weight:bold; font-size:13px; display:block; margin-bottom:4px;">Animal Type / Species</label>
           <input type="text" required placeholder="e.g., Injured Hawk, Stray Dog with Broken Leg, Deer..." style="width:100%; padding:10px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:12px; box-sizing:border-box;">
           
@@ -192,7 +195,7 @@
     function openSponsorModal() {
       showModal(`
         <h2 style="color:#059669; margin-top:0;">Sponsor Animal Surgeries & Recovery</h2>
-        <p style="color:#475569; font-size:14px;">100% of donations fund emergency medications, specialized wildlife formulas, and surgical supplies.</p>
+        <p style="color:#475569; font-size:14px;">Donation amounts are illustrative and no payment is processed. In a real sanctuary, gifts would fund medications, wildlife formula and surgical supplies.</p>
         <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:15px;">
           <button onclick="alert('Thank you! $25 Bandages & IV sponsorship confirmed.'); closeModal();" class="btn-emerald" style="padding:10px; font-size:13px;">$25 (Meds)</button>
           <button onclick="alert('Thank you! $75 Surgery Tray sponsorship confirmed.'); class="btn-emerald" style="padding:10px; font-size:13px;">$75 (Surgery)</button>
@@ -207,7 +210,7 @@
         <p style="color:#475569; font-size:14px;">Join our team of certified wildlife transporters, animal caregivers, and foster parents.</p>
         <input type="text" placeholder="Your Name" style="width:100%; padding:10px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:10px; box-sizing:border-box;">
         <input type="email" placeholder="Your Email" style="width:100%; padding:10px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:12px; box-sizing:border-box;">
-        <button onclick="alert('Thank you! Volunteer coordinator will reach out for orientation.'); closeModal();" class="btn-emerald" style="width:100%; padding:12px;">Sign Up for Orientation ↗</button>
+        <button onclick="alert('Demo only - no application was sent.'); closeModal();" class="btn-emerald" style="width:100%; padding:12px;">Sign Up for Orientation ↗</button>
       `);
     }
 
@@ -215,7 +218,7 @@
       showModal(`
         <h2 style="color:#059669; margin-top:0;">Sponsor Recovery for ${name}</h2>
         <p style="color:#475569;">Your direct support provides antibiotics, specialized nutrition, and daily veterinary checkups.</p>
-        <button onclick="alert('Thank you for sponsoring ' + '${name}' + '! Regular progress photos will be sent to your email.'); closeModal();" class="btn-emerald" style="width:100%; padding:14px; font-size:16px;">Confirm $50 Recovery Sponsorship 💚</button>
+        <button onclick="alert('Demo only - no sponsorship was charged.'); closeModal();" class="btn-emerald" style="width:100%; padding:14px; font-size:16px;">Confirm $50 Recovery Sponsorship 💚</button>
       `);
     }
 
@@ -225,7 +228,7 @@
         <p style="color:#475569; font-size:14px;">All potential foster homes undergo a gentle home check and questionnaire to ensure a peaceful environment.</p>
         <input type="text" placeholder="Full Name" style="width:100%; padding:10px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:10px; box-sizing:border-box;">
         <input type="tel" placeholder="Phone Number" style="width:100%; padding:10px; border:1px solid #cbd5e1; border-radius:8px; margin-bottom:12px; box-sizing:border-box;">
-        <button onclick="alert('Application submitted! Our adoption counselor will call you within 24 hours.'); closeModal();" class="btn-emerald" style="width:100%; padding:12px;">Submit Foster Application 🏡</button>
+        <button onclick="alert('Demo only - no application was sent.'); closeModal();" class="btn-emerald" style="width:100%; padding:12px;">Submit Foster Application 🏡</button>
       `);
     }
 
